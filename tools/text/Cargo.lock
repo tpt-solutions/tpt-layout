@@ -54,12 +54,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "self_cell"
-version = "1.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813"
-
-[[package]]
 name = "smallvec"
 version = "1.16.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -86,10 +80,9 @@ dependencies = [
 [[package]]
 name = "tpt-text"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-text?rev=dc8f578d4b76c98d3a50c2cbfb03f6675f67ca99#dc8f578d4b76c98d3a50c2cbfb03f6675f67ca99"
+source = "git+https://github.com/tpt-solutions/tpt-text?rev=a241782cdb19f3ac2e85bb9074c9a0879b4d53ba#a241782cdb19f3ac2e85bb9074c9a0879b4d53ba"
 dependencies = [
  "rustybuzz",
- "self_cell",
  "spin",
  "tpt-text-linebreak",
  "unicode-bidi",
@@ -99,7 +92,7 @@ dependencies = [
 [[package]]
 name = "tpt-text-linebreak"
 version = "0.1.0"
-source = "git+https://github.com/tpt-solutions/tpt-text?rev=dc8f578d4b76c98d3a50c2cbfb03f6675f67ca99#dc8f578d4b76c98d3a50c2cbfb03f6675f67ca99"
+source = "git+https://github.com/tpt-solutions/tpt-text?rev=a241782cdb19f3ac2e85bb9074c9a0879b4d53ba#a241782cdb19f3ac2e85bb9074c9a0879b4d53ba"
 
 [[package]]
 name = "ttf-parser"

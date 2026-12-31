@@ -13,4 +13,4 @@ publish = false
 [dependencies]
 tpt-layout = { path = "../.." }
 # tpt-text is not on crates.io. It is pinned to a commit so builds are reproducible.
-tpt-text = { git = "https://github.com/tpt-solutions/tpt-text", rev = "dc8f578d4b76c98d3a50c2cbfb03f6675f67ca99" }
+tpt-text = { git = "https://github.com/tpt-solutions/tpt-text", rev = "a241782cdb19f3ac2e85bb9074c9a0879b4d53ba" }
